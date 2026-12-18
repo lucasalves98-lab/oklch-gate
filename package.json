@@ -1,0 +1,87 @@
+{
+  "name": "oklch-gate",
+  "version": "0.1.0",
+  "description": "Zero-dependency CI quality gates for OKLCH multi-surface contrast (WCAG 2.1), CVD-safe data visualization palettes, and dense-UI portal accessibility.",
+  "keywords": [
+    "oklch",
+    "oklab",
+    "wcag",
+    "accessibility",
+    "a11y",
+    "contrast",
+    "colorblind",
+    "cvd",
+    "design-tokens",
+    "design-system",
+    "vitest",
+    "playwright",
+    "cli"
+  ],
+  "homepage": "https://github.com/lucasalves98-lab/oklch-gate#readme",
+  "bugs": {
+    "url": "https://github.com/lucasalves98-lab/oklch-gate/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucasalves98-lab/oklch-gate.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Lucas Alves",
+    "url": "https://lucasalves98.netlify.app/"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "oklch-gate": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./vitest": {
+      "types": "./dist/vitest.d.ts",
+      "import": "./dist/vitest.js"
+    },
+    "./playwright": {
+      "types": "./dist/playwright.d.ts",
+      "import": "./dist/playwright.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "smoke": "node dist/cli.js check examples/dense-app-tokens.css --config examples/oklch-gate.config.json",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build && npm run smoke"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "peerDependencies": {
+    "@playwright/test": ">=1.40.0",
+    "vitest": ">=1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@playwright/test": {
+      "optional": true
+    },
+    "vitest": {
+      "optional": true
+    }
+  }
+}

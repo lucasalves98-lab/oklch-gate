@@ -1,0 +1,76 @@
+{
+  "themes": [
+    {
+      "name": "Light Theme",
+      "selector": "[data-theme=\"light\"]",
+      "surfaces": [
+        "--bg-canvas",
+        "--bg-subtle",
+        "--bg-surface",
+        "--bg-elevated",
+        "--bg-overlay"
+      ],
+      "foregrounds": [
+        "--fg-primary",
+        "--fg-secondary",
+        "--fg-muted",
+        "--fg-link"
+      ],
+      "hierarchy": [
+        "--fg-primary",
+        "--fg-secondary",
+        "--fg-muted"
+      ],
+      "minContrast": 4.5,
+      "minHierarchyGap": 0.08,
+      "dataViz": {
+        "surface": "--bg-surface",
+        "series": [
+          "--viz-1",
+          "--viz-2",
+          "--viz-3",
+          "--viz-4"
+        ],
+        "minNormalDelta": 0.12,
+        "minCvdDelta": 0.08,
+        "minSurfaceContrast": 3.0
+      }
+    },
+    {
+      "name": "Dark Theme",
+      "selector": "[data-theme=\"dark\"]",
+      "surfaces": [
+        "--bg-canvas",
+        "--bg-subtle",
+        "--bg-surface",
+        "--bg-elevated",
+        "--bg-overlay"
+      ],
+      "foregrounds": [
+        "--fg-primary",
+        "--fg-secondary",
+        "--fg-muted",
+        "--fg-link"
+      ],
+      "hierarchy": [
+        "--fg-primary",
+        "--fg-secondary",
+        "--fg-muted"
+      ],
+      "minContrast": 4.5,
+      "minHierarchyGap": 0.08,
+      "dataViz": {
+        "surface": "--bg-surface",
+        "series": [
+          "--viz-1",
+          "--viz-2",
+          "--viz-3",
+          "--viz-4"
+        ],
+        "minNormalDelta": 0.12,
+        "minCvdDelta": 0.08,
+        "minSurfaceContrast": 3.0
+      }
+    }
+  ]
+}
