@@ -1,10 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { oklchGateMatchers } from "../src/vitest.js";
 
-expect.extend(oklchGateMatchers);
+expect.extend(oklchGateMatchers as Parameters<typeof expect.extend>[0]);
 
 declare module "vitest" {
-  interface Assertion<T = unknown> {
+  interface Assertion<T = any> {
     toMeetContrastOnSurfaces(options: {
       surfaces: Record<string, string>;
       minContrast?: number;
